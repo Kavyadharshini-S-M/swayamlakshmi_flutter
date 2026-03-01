@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "743011659459",
+    "project_id": "swayamlakshmi-92614",
+    "storage_bucket": "swayamlakshmi-92614.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743011659459:android:437d625bcfe6b3ba437c76",
+        "android_client_info": {
+          "package_name": "com.example.swayamlakshmi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "743011659459-ommgekj0c88pk84pq6uo6su1b5khbv87.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.swayamlakshmi",
+            "certificate_hash": "7e1062f96192fe24cf57ef858542b4cbcfb0b599"
+          }
+        },
+        {
+          "client_id": "743011659459-n2jeg4k207inc0bt8c12rjdnlacafncf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVEHwIL8k9h9-UGLF4Mgo11z8u81ISXeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "743011659459-n2jeg4k207inc0bt8c12rjdnlacafncf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
